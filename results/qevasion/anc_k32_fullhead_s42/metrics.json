@@ -1,0 +1,66 @@
+{
+  "task": "qevasion",
+  "name": "anc_k32_fullhead_s42",
+  "n": 308,
+  "accuracy": 0.5194805194805194,
+  "macro_precision": 0.4166666666666667,
+  "macro_recall": 0.43486453897298616,
+  "macro_f1": 0.4210422386460005,
+  "confusion_matrix": [
+    [
+      33,
+      43,
+      3
+    ],
+    [
+      68,
+      120,
+      18
+    ],
+    [
+      4,
+      12,
+      7
+    ]
+  ],
+  "classification_report": {
+    "Clear Reply": {
+      "precision": 0.3142857142857143,
+      "recall": 0.4177215189873418,
+      "f1-score": 0.358695652173913,
+      "support": 79.0
+    },
+    "Ambivalent Reply": {
+      "precision": 0.6857142857142857,
+      "recall": 0.5825242718446602,
+      "f1-score": 0.6299212598425197,
+      "support": 206.0
+    },
+    "Clear Non-Reply": {
+      "precision": 0.25,
+      "recall": 0.30434782608695654,
+      "f1-score": 0.27450980392156865,
+      "support": 23.0
+    },
+    "accuracy": 0.5194805194805194,
+    "macro avg": {
+      "precision": 0.4166666666666667,
+      "recall": 0.43486453897298616,
+      "f1-score": 0.4210422386460005,
+      "support": 308.0
+    },
+    "weighted avg": {
+      "precision": 0.5579081632653061,
+      "recall": 0.5194805194805194,
+      "f1-score": 0.5338131868165398,
+      "support": 308.0
+    }
+  },
+  "metadata": {
+    "encoder_training_samples": 96,
+    "head_training_samples": 2327,
+    "seed": 42,
+    "encoder_checkpoint": "models\\qevasion\\anc_k32_s42\\encoder.pt",
+    "valid_macro_f1": 0.4149280223715588
+  }
+}

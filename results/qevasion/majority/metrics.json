@@ -1,0 +1,62 @@
+{
+  "task": "qevasion",
+  "name": "majority",
+  "n": 308,
+  "accuracy": 0.6688311688311688,
+  "macro_precision": 0.22294372294372292,
+  "macro_recall": 0.3333333333333333,
+  "macro_f1": 0.26718547341115434,
+  "confusion_matrix": [
+    [
+      0,
+      79,
+      0
+    ],
+    [
+      0,
+      206,
+      0
+    ],
+    [
+      0,
+      23,
+      0
+    ]
+  ],
+  "classification_report": {
+    "Clear Reply": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 79.0
+    },
+    "Ambivalent Reply": {
+      "precision": 0.6688311688311688,
+      "recall": 1.0,
+      "f1-score": 0.8015564202334631,
+      "support": 206.0
+    },
+    "Clear Non-Reply": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 23.0
+    },
+    "accuracy": 0.6688311688311688,
+    "macro avg": {
+      "precision": 0.22294372294372292,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.26718547341115434,
+      "support": 308.0
+    },
+    "weighted avg": {
+      "precision": 0.4473351324000674,
+      "recall": 0.6688311688311688,
+      "f1-score": 0.5361059174288746,
+      "support": 308.0
+    }
+  },
+  "metadata": {
+    "n_train": 2327
+  }
+}

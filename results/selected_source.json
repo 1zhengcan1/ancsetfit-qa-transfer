@@ -1,0 +1,22 @@
+{
+  "name": "tfidf_1",
+  "criterion": "validation Macro-F1 only",
+  "candidates": [
+    [
+      0.4550398336684293,
+      "tfidf_1"
+    ],
+    [
+      0.4235995567953043,
+      "tfidf_2"
+    ],
+    [
+      0.4302371265470897,
+      "frozen_base_full"
+    ],
+    [
+      0.4149280223715588,
+      "anc_k32_fullhead_s42"
+    ]
+  ]
+}

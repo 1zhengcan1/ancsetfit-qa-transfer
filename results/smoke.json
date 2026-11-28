@@ -1,0 +1,16 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.7.1+cu128",
+  "cuda_runtime": "12.8",
+  "cuda_available": true,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "gpu_total_gb": 7.95953369140625,
+  "embedding_shape": [
+    6,
+    768
+  ],
+  "save_reload_max_abs_diff": 0.0,
+  "available_ram_gb": 0.5181159973144531,
+  "total_ram_gb": 15.21822738647461
+}

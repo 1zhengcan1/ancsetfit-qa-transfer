@@ -1,0 +1,53 @@
+{
+  "task": "qnli",
+  "name": "eff_tfidf_p30_s43",
+  "n": 5463,
+  "accuracy": 0.5963756177924218,
+  "macro_precision": 0.5973138968691918,
+  "macro_recall": 0.59568595947949,
+  "macro_f1": 0.5943714755806437,
+  "confusion_matrix": [
+    [
+      1437,
+      1265
+    ],
+    [
+      940,
+      1821
+    ]
+  ],
+  "classification_report": {
+    "entailment": {
+      "precision": 0.6045435422801851,
+      "recall": 0.5318282753515914,
+      "f1-score": 0.5658594211458948,
+      "support": 2702.0
+    },
+    "not_entailment": {
+      "precision": 0.5900842514581983,
+      "recall": 0.6595436436073886,
+      "f1-score": 0.6228835300153925,
+      "support": 2761.0
+    },
+    "accuracy": 0.5963756177924218,
+    "macro avg": {
+      "precision": 0.5973138968691918,
+      "recall": 0.59568595947949,
+      "f1-score": 0.5943714755806437,
+      "support": 5463.0
+    },
+    "weighted avg": {
+      "precision": 0.5972358172281065,
+      "recall": 0.5963756177924218,
+      "f1-score": 0.5946794036808909,
+      "support": 5463.0
+    }
+  },
+  "metadata": {
+    "seed": 43,
+    "ratio": 0.3,
+    "n_train": 28268,
+    "full_pool": 94230,
+    "elapsed_seconds": 4.533403999987058
+  }
+}

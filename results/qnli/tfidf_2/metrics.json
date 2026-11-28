@@ -1,0 +1,58 @@
+{
+  "task": "qnli",
+  "name": "tfidf_2",
+  "n": 5463,
+  "accuracy": 0.6047958996888156,
+  "macro_precision": 0.604811516792038,
+  "macro_recall": 0.6048229529898708,
+  "macro_f1": 0.6047894903763367,
+  "confusion_matrix": [
+    [
+      1641,
+      1061
+    ],
+    [
+      1098,
+      1663
+    ]
+  ],
+  "classification_report": {
+    "entailment": {
+      "precision": 0.5991237677984665,
+      "recall": 0.6073279052553664,
+      "f1-score": 0.6031979415548613,
+      "support": 2702.0
+    },
+    "not_entailment": {
+      "precision": 0.6104992657856094,
+      "recall": 0.6023180007243752,
+      "f1-score": 0.6063810391978122,
+      "support": 2761.0
+    },
+    "accuracy": 0.6047958996888156,
+    "macro avg": {
+      "precision": 0.604811516792038,
+      "recall": 0.6048229529898708,
+      "f1-score": 0.6047894903763367,
+      "support": 5463.0
+    },
+    "weighted avg": {
+      "precision": 0.6048729440647125,
+      "recall": 0.6047958996888156,
+      "f1-score": 0.6048066789870756,
+      "support": 5463.0
+    }
+  },
+  "metadata": {
+    "n_train": 94230,
+    "valid_macro_f1": 0.6261130748649049,
+    "C": 10.0,
+    "class_weight": null,
+    "ngram": [
+      1,
+      2
+    ],
+    "features": 30000,
+    "elapsed_seconds": 27.450354800006608
+  }
+}

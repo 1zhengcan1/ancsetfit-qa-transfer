@@ -1,0 +1,432 @@
+{
+  "qevasion": {
+    "train": {
+      "n": 3448,
+      "fields": {
+        "title": {
+          "dtype": "object",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "date": {
+          "dtype": "object",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "president": {
+          "dtype": "object",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "url": {
+          "dtype": "object",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "question_order": {
+          "dtype": "int64",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "interview_question": {
+          "dtype": "object",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "interview_answer": {
+          "dtype": "object",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "gpt3.5_summary": {
+          "dtype": "object",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "gpt3.5_prediction": {
+          "dtype": "object",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "question": {
+          "dtype": "object",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "annotator_id": {
+          "dtype": "object",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "annotator1": {
+          "dtype": "object",
+          "missing_n": 3448,
+          "missing_fraction": 1.0
+        },
+        "annotator2": {
+          "dtype": "object",
+          "missing_n": 3448,
+          "missing_fraction": 1.0
+        },
+        "annotator3": {
+          "dtype": "object",
+          "missing_n": 3448,
+          "missing_fraction": 1.0
+        },
+        "inaudible": {
+          "dtype": "bool",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "multiple_questions": {
+          "dtype": "bool",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "affirmative_questions": {
+          "dtype": "bool",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "index": {
+          "dtype": "int64",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "clarity_label": {
+          "dtype": "object",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "evasion_label": {
+          "dtype": "object",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        }
+      }
+    },
+    "test": {
+      "n": 308,
+      "fields": {
+        "title": {
+          "dtype": "object",
+          "missing_n": 308,
+          "missing_fraction": 1.0
+        },
+        "date": {
+          "dtype": "object",
+          "missing_n": 308,
+          "missing_fraction": 1.0
+        },
+        "president": {
+          "dtype": "object",
+          "missing_n": 308,
+          "missing_fraction": 1.0
+        },
+        "url": {
+          "dtype": "object",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "question_order": {
+          "dtype": "int64",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "interview_question": {
+          "dtype": "object",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "interview_answer": {
+          "dtype": "object",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "gpt3.5_summary": {
+          "dtype": "object",
+          "missing_n": 308,
+          "missing_fraction": 1.0
+        },
+        "gpt3.5_prediction": {
+          "dtype": "object",
+          "missing_n": 308,
+          "missing_fraction": 1.0
+        },
+        "question": {
+          "dtype": "object",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "annotator_id": {
+          "dtype": "object",
+          "missing_n": 308,
+          "missing_fraction": 1.0
+        },
+        "annotator1": {
+          "dtype": "object",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "annotator2": {
+          "dtype": "object",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "annotator3": {
+          "dtype": "object",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "inaudible": {
+          "dtype": "bool",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "multiple_questions": {
+          "dtype": "bool",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "affirmative_questions": {
+          "dtype": "bool",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "index": {
+          "dtype": "int64",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "clarity_label": {
+          "dtype": "object",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "evasion_label": {
+          "dtype": "object",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        }
+      }
+    },
+    "processed_train": {
+      "president_counts": {
+        "Donald J. Trump": 1062,
+        "Barack Obama": 707,
+        "Joseph R. Biden": 281,
+        "George W. Bush": 277
+      },
+      "question_words": {
+        "count": 2327.0,
+        "mean": 14.47013321873657,
+        "std": 8.924197694831317,
+        "min": 1.0,
+        "50%": 12.0,
+        "95%": 31.0,
+        "99%": 44.73999999999978,
+        "max": 80.0
+      },
+      "answer_words": {
+        "count": 2327.0,
+        "mean": 284.0945423291792,
+        "std": 285.97344368036585,
+        "min": 1.0,
+        "50%": 204.0,
+        "95%": 846.5999999999985,
+        "99%": 1154.699999999999,
+        "max": 2117.0
+      },
+      "largest_interview_group_n": 67,
+      "evasion_counts": {
+        "Explicit": 738,
+        "Dodging": 466,
+        "Implicit": 331,
+        "General": 272,
+        "Deflection": 232,
+        "Declining to answer": 91,
+        "Claims ignorance": 86,
+        "Clarification": 58,
+        "Partial/half-answer": 53
+      },
+      "answer_words_median_by_label": {
+        "0": 179.0,
+        "1": 239.5,
+        "2": 42.0
+      }
+    },
+    "processed_valid": {
+      "president_counts": {
+        "Barack Obama": 136,
+        "Donald J. Trump": 119,
+        "Joseph R. Biden": 114,
+        "George W. Bush": 105
+      },
+      "question_words": {
+        "count": 474.0,
+        "mean": 15.10126582278481,
+        "std": 8.922397316304192,
+        "min": 1.0,
+        "50%": 13.5,
+        "95%": 30.0,
+        "99%": 42.539999999999964,
+        "max": 76.0
+      },
+      "answer_words": {
+        "count": 474.0,
+        "mean": 372.35021097046416,
+        "std": 380.8110346510539,
+        "min": 1.0,
+        "50%": 261.5,
+        "95%": 1210.0,
+        "99%": 1611.0,
+        "max": 1667.0
+      },
+      "largest_interview_group_n": 38,
+      "evasion_counts": {
+        "Explicit": 139,
+        "Dodging": 94,
+        "Implicit": 77,
+        "Deflection": 69,
+        "General": 38,
+        "Partial/half-answer": 17,
+        "Declining to answer": 15,
+        "Claims ignorance": 13,
+        "Clarification": 12
+      },
+      "answer_words_median_by_label": {
+        "0": 262.0,
+        "1": 322.0,
+        "2": 57.0
+      }
+    },
+    "processed_test": {
+      "president_counts": {
+        "null": 308
+      },
+      "question_words": {
+        "count": 308.0,
+        "mean": 15.25974025974026,
+        "std": 8.987726118391725,
+        "min": 3.0,
+        "50%": 14.0,
+        "95%": 33.0,
+        "99%": 42.93000000000001,
+        "max": 66.0
+      },
+      "answer_words": {
+        "count": 308.0,
+        "mean": 326.3084415584416,
+        "std": 257.43197892289174,
+        "min": 1.0,
+        "50%": 291.5,
+        "95%": 814.0,
+        "99%": 1143.7900000000006,
+        "max": 1309.0
+      },
+      "largest_interview_group_n": 29,
+      "evasion_counts": {
+        "": 308
+      },
+      "answer_words_median_by_label": {
+        "0": 268.0,
+        "1": 322.5,
+        "2": 115.0
+      }
+    }
+  },
+  "qnli": {
+    "train": {
+      "n": 104743,
+      "fields": {
+        "question": {
+          "dtype": "object",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "sentence": {
+          "dtype": "object",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "label": {
+          "dtype": "int64",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "idx": {
+          "dtype": "int32",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        }
+      }
+    },
+    "validation": {
+      "n": 5463,
+      "fields": {
+        "question": {
+          "dtype": "object",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "sentence": {
+          "dtype": "object",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "label": {
+          "dtype": "int64",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "idx": {
+          "dtype": "int32",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        }
+      }
+    }
+  },
+  "emotion": {
+    "train": {
+      "n": 16000,
+      "fields": {
+        "text": {
+          "dtype": "object",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "label": {
+          "dtype": "int64",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "label_text": {
+          "dtype": "object",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        }
+      }
+    },
+    "test": {
+      "n": 2000,
+      "fields": {
+        "text": {
+          "dtype": "object",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "label": {
+          "dtype": "int64",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        },
+        "label_text": {
+          "dtype": "object",
+          "missing_n": 0,
+          "missing_fraction": 0.0
+        }
+      }
+    }
+  }
+}

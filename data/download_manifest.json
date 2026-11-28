@@ -1,0 +1,61 @@
+[
+  {
+    "kind": "model",
+    "repo": "sentence-transformers/paraphrase-mpnet-base-v2",
+    "revision": "6cc9279c672dc57f94445ef259b28a1b736fec8f",
+    "files": [
+      "1_Pooling/config.json",
+      "README.md",
+      "config.json",
+      "config_sentence_transformers.json",
+      "model.safetensors",
+      "modules.json",
+      "sentence_bert_config.json",
+      "special_tokens_map.json",
+      "tokenizer.json",
+      "tokenizer_config.json",
+      "vocab.txt"
+    ],
+    "downloaded_utc": "2026-11-28T09:03:40Z"
+  },
+  {
+    "kind": "dataset",
+    "repo": "ailsntua/QEvasion",
+    "revision": "3afc18f0b582b3cfdb927822cff57ddc6e871f9c",
+    "files": [
+      "README.md",
+      "data/test-00000-of-00001.parquet",
+      "data/train-00000-of-00001.parquet"
+    ],
+    "downloaded_utc": "2026-11-28T09:03:40Z"
+  },
+  {
+    "kind": "dataset",
+    "repo": "nyu-mll/glue",
+    "revision": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+    "files": [
+      "qnli/test-00000-of-00001.parquet",
+      "qnli/train-00000-of-00001.parquet",
+      "qnli/validation-00000-of-00001.parquet",
+      "README.md"
+    ],
+    "downloaded_utc": "2026-11-28T09:03:41Z"
+  },
+  {
+    "kind": "dataset",
+    "repo": "SetFit/emotion",
+    "revision": "6c362e04d016f6b6a9377e85c3b944140f0b96c9",
+    "files": [
+      "README.md",
+      "test.jsonl",
+      "train.jsonl",
+      "validation.jsonl"
+    ],
+    "downloaded_utc": "2026-11-28T09:03:41Z"
+  },
+  {
+    "kind": "code",
+    "repo": "AmaliePauli/AncSetfit",
+    "revision": "74bc44450568e22165f78106090a7c9b626b124a"
+  }
+]

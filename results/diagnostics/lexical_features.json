@@ -1,0 +1,141 @@
+{
+  "model": "tfidf_1",
+  "scope": "Largest positive coefficients in each class linear score. Associations in this model, not causal explanations or standalone decision rules.",
+  "classes": [
+    {
+      "label": 0,
+      "top_positive_terms": [
+        {
+          "term": "yes",
+          "coefficient": 3.451386115190649
+        },
+        {
+          "term": "no",
+          "coefficient": 1.935701613783987
+        },
+        {
+          "term": "do",
+          "coefficient": 1.0154391123217419
+        },
+        {
+          "term": "we",
+          "coefficient": 0.9494894584749006
+        },
+        {
+          "term": "finish",
+          "coefficient": 0.9258097035037249
+        },
+        {
+          "term": "my",
+          "coefficient": 0.9218230353151546
+        },
+        {
+          "term": "permission",
+          "coefficient": 0.8376644902375783
+        },
+        {
+          "term": "did",
+          "coefficient": 0.8338462490358631
+        },
+        {
+          "term": "than",
+          "coefficient": 0.7994568981478765
+        },
+        {
+          "term": "think",
+          "coefficient": 0.7851960412018574
+        }
+      ]
+    },
+    {
+      "label": 1,
+      "top_positive_terms": [
+        {
+          "term": "please",
+          "coefficient": 0.9328165768602774
+        },
+        {
+          "term": "nato",
+          "coefficient": 0.9322352297747818
+        },
+        {
+          "term": "political",
+          "coefficient": 0.9079779378807994
+        },
+        {
+          "term": "everybody",
+          "coefficient": 0.8890974806399307
+        },
+        {
+          "term": "this",
+          "coefficient": 0.8863344405458687
+        },
+        {
+          "term": "syria",
+          "coefficient": 0.8334317649248891
+        },
+        {
+          "term": "believe",
+          "coefficient": 0.8180349640684629
+        },
+        {
+          "term": "call",
+          "coefficient": 0.8119268260875628
+        },
+        {
+          "term": "called",
+          "coefficient": 0.8009090936045201
+        },
+        {
+          "term": "and",
+          "coefficient": 0.7804216595124879
+        }
+      ]
+    },
+    {
+      "label": 2,
+      "top_positive_terms": [
+        {
+          "term": "don",
+          "coefficient": 2.498313380346152
+        },
+        {
+          "term": "know",
+          "coefficient": 1.839762016681482
+        },
+        {
+          "term": "question",
+          "coefficient": 1.6945642575296558
+        },
+        {
+          "term": "stuffed",
+          "coefficient": 1.508703910836541
+        },
+        {
+          "term": "you",
+          "coefficient": 1.4970459812792913
+        },
+        {
+          "term": "yet",
+          "coefficient": 1.3674950102519545
+        },
+        {
+          "term": "transcript",
+          "coefficient": 1.352634264164193
+        },
+        {
+          "term": "questions",
+          "coefficient": 1.281212159327954
+        },
+        {
+          "term": "answer",
+          "coefficient": 1.2699511568111124
+        },
+        {
+          "term": "wish",
+          "coefficient": 1.1752316590700336
+        }
+      ]
+    }
+  ]
+}

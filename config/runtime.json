@@ -1,0 +1,6 @@
+{
+  "micro_batch": 8,
+  "gradient_accumulation": 2,
+  "effective_batch": 16,
+  "selection": "largest tested batch with peak reserved GPU memory under 5.3 GiB"
+}

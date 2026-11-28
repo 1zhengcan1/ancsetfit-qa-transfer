@@ -1,0 +1,16 @@
+{
+  "checks": [
+    "qevasion: disjoint groups and text pairs",
+    "qnli: disjoint groups and text pairs",
+    "emotion: disjoint groups and text pairs",
+    "68 result files: metrics recalculated from predictions",
+    "base seed 42: nested 10/30/100% sets, full 100% verified",
+    "base seed 43: nested 10/30/100% sets, full 100% verified",
+    "base seed 44: nested 10/30/100% sets, full 100% verified",
+    "source_anc seed 42: nested 10/30/100% sets, full 100% verified",
+    "source_anc seed 43: nested 10/30/100% sets, full 100% verified",
+    "source_anc seed 44: nested 10/30/100% sets, full 100% verified"
+  ],
+  "result_files_verified": 68,
+  "note": "Passing available checks does not imply all required experiments have finished."
+}

@@ -1,0 +1,71 @@
+{
+  "task": "qevasion",
+  "name": "tfidf_1",
+  "n": 308,
+  "accuracy": 0.5909090909090909,
+  "macro_precision": 0.4316610925306577,
+  "macro_recall": 0.45472372576155085,
+  "macro_f1": 0.4376064926912384,
+  "confusion_matrix": [
+    [
+      22,
+      46,
+      11
+    ],
+    [
+      37,
+      152,
+      17
+    ],
+    [
+      6,
+      9,
+      8
+    ]
+  ],
+  "classification_report": {
+    "Clear Reply": {
+      "precision": 0.3384615384615385,
+      "recall": 0.27848101265822783,
+      "f1-score": 0.3055555555555556,
+      "support": 79.0
+    },
+    "Ambivalent Reply": {
+      "precision": 0.7342995169082126,
+      "recall": 0.7378640776699029,
+      "f1-score": 0.7360774818401937,
+      "support": 206.0
+    },
+    "Clear Non-Reply": {
+      "precision": 0.2222222222222222,
+      "recall": 0.34782608695652173,
+      "f1-score": 0.2711864406779661,
+      "support": 23.0
+    },
+    "accuracy": 0.5909090909090909,
+    "macro avg": {
+      "precision": 0.4316610925306577,
+      "recall": 0.45472372576155085,
+      "f1-score": 0.4376064926912384,
+      "support": 308.0
+    },
+    "weighted avg": {
+      "precision": 0.5945301075735858,
+      "recall": 0.5909090909090909,
+      "f1-score": 0.5909355139076689,
+      "support": 308.0
+    }
+  },
+  "metadata": {
+    "n_train": 2327,
+    "valid_macro_f1": 0.4550398336684293,
+    "C": 1.0,
+    "class_weight": "balanced",
+    "ngram": [
+      1,
+      1
+    ],
+    "features": 9625,
+    "elapsed_seconds": 3.099958000006154
+  }
+}

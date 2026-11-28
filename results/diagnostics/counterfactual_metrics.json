@@ -1,0 +1,50 @@
+{
+  "tfidf_1": {
+    "n": 30,
+    "original_accuracy": 0.4,
+    "paraphrase_accuracy": 0.43333333333333335,
+    "paraphrase_consistency": 0.9333333333333333,
+    "paraphrase_both_correct": 0.4,
+    "replacement_scored_n": 28,
+    "replacement_accuracy": 0.7142857142857143,
+    "replacement_expected_flip_n": 15,
+    "replacement_flip_success": 0.06666666666666667,
+    "limitation": "Consistency alone is not correctness. Edited labels are AI-assisted diagnostic judgments without independent human verification; this is not a population estimate."
+  },
+  "tfidf_2": {
+    "n": 30,
+    "original_accuracy": 0.5333333333333333,
+    "paraphrase_accuracy": 0.5333333333333333,
+    "paraphrase_consistency": 0.9333333333333333,
+    "paraphrase_both_correct": 0.5,
+    "replacement_scored_n": 28,
+    "replacement_accuracy": 0.6785714285714286,
+    "replacement_expected_flip_n": 15,
+    "replacement_flip_success": 0.06666666666666667,
+    "limitation": "Consistency alone is not correctness. Edited labels are AI-assisted diagnostic judgments without independent human verification; this is not a population estimate."
+  },
+  "frozen_base_full": {
+    "n": 30,
+    "original_accuracy": 0.4,
+    "paraphrase_accuracy": 0.4666666666666667,
+    "paraphrase_consistency": 0.8333333333333334,
+    "paraphrase_both_correct": 0.36666666666666664,
+    "replacement_scored_n": 28,
+    "replacement_accuracy": 0.39285714285714285,
+    "replacement_expected_flip_n": 15,
+    "replacement_flip_success": 0.5333333333333333,
+    "limitation": "Consistency alone is not correctness. Edited labels are AI-assisted diagnostic judgments without independent human verification; this is not a population estimate."
+  },
+  "anc_k32_fullhead_s42": {
+    "n": 30,
+    "original_accuracy": 0.4666666666666667,
+    "paraphrase_accuracy": 0.4666666666666667,
+    "paraphrase_consistency": 0.9333333333333333,
+    "paraphrase_both_correct": 0.43333333333333335,
+    "replacement_scored_n": 28,
+    "replacement_accuracy": 0.4642857142857143,
+    "replacement_expected_flip_n": 15,
+    "replacement_flip_success": 0.4,
+    "limitation": "Consistency alone is not correctness. Edited labels are AI-assisted diagnostic judgments without independent human verification; this is not a population estimate."
+  }
+}

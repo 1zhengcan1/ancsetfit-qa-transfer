@@ -1,0 +1,146 @@
+{
+  "qevasion": {
+    "raw_train": 3448,
+    "raw_test": 308,
+    "cleaning": {
+      "invalid": 0,
+      "conflicting_rows": 32,
+      "duplicates": 60
+    },
+    "test_source_overlap_removed": 555,
+    "test_internal_duplicate_pairs": 0,
+    "splits": {
+      "train": {
+        "n": 2327,
+        "labels": {
+          "0": 738,
+          "1": 1354,
+          "2": 235
+        },
+        "groups": 200,
+        "avg_question_words": 14.47013321873657,
+        "avg_answer_words": 284.0945423291792
+      },
+      "valid": {
+        "n": 474,
+        "labels": {
+          "0": 139,
+          "1": 295,
+          "2": 40
+        },
+        "groups": 48,
+        "avg_question_words": 15.10126582278481,
+        "avg_answer_words": 372.35021097046416
+      },
+      "test": {
+        "n": 308,
+        "labels": {
+          "0": 79,
+          "1": 206,
+          "2": 23
+        },
+        "groups": 56,
+        "avg_question_words": 15.25974025974026,
+        "avg_answer_words": 326.3084415584416
+      }
+    }
+  },
+  "qnli": {
+    "raw_train": 104743,
+    "raw_test": 5463,
+    "cleaning": {
+      "invalid": 0,
+      "conflicting_rows": 0,
+      "duplicates": 22
+    },
+    "test_source_overlap_removed": 4,
+    "test_internal_duplicate_pairs": 0,
+    "splits": {
+      "train": {
+        "n": 94230,
+        "labels": {
+          "0": 47119,
+          "1": 47111
+        },
+        "groups": 47082,
+        "avg_question_words": 9.935816618911176,
+        "avg_answer_words": 26.522583041494215
+      },
+      "valid": {
+        "n": 10487,
+        "labels": {
+          "0": 5245,
+          "1": 5242
+        },
+        "groups": 5235,
+        "avg_question_words": 9.89863640698007,
+        "avg_answer_words": 26.514160389053114
+      },
+      "test": {
+        "n": 5463,
+        "labels": {
+          "0": 2702,
+          "1": 2761
+        },
+        "groups": 4100,
+        "avg_question_words": 10.043382756727073,
+        "avg_answer_words": 27.58813838550247
+      }
+    }
+  },
+  "emotion": {
+    "raw_train": 16000,
+    "raw_test": 2000,
+    "cleaning": {
+      "invalid": 0,
+      "conflicting_rows": 60,
+      "duplicates": 1
+    },
+    "test_source_overlap_removed": 11,
+    "test_internal_duplicate_pairs": 0,
+    "splits": {
+      "train": {
+        "n": 12742,
+        "labels": {
+          "0": 3744,
+          "1": 4218,
+          "2": 1045,
+          "3": 1726,
+          "4": 1561,
+          "5": 448
+        },
+        "groups": 12742,
+        "avg_question_words": 19.175718097629886,
+        "avg_answer_words": 0.0
+      },
+      "valid": {
+        "n": 3186,
+        "labels": {
+          "0": 917,
+          "1": 1125,
+          "2": 240,
+          "3": 426,
+          "4": 362,
+          "5": 116
+        },
+        "groups": 3186,
+        "avg_question_words": 19.188010043942246,
+        "avg_answer_words": 0.0
+      },
+      "test": {
+        "n": 2000,
+        "labels": {
+          "0": 581,
+          "1": 695,
+          "2": 159,
+          "3": 275,
+          "4": 224,
+          "5": 66
+        },
+        "groups": 2000,
+        "avg_question_words": 19.154,
+        "avg_answer_words": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "task": "qevasion",
+  "method": "setfit",
+  "k_per_class": 8,
+  "seed": 44,
+  "sample_ids": [
+    "qevasion_train_2230",
+    "qevasion_train_1850",
+    "qevasion_train_2362",
+    "qevasion_train_427",
+    "qevasion_train_1982",
+    "qevasion_train_2267",
+    "qevasion_train_1747",
+    "qevasion_train_429",
+    "qevasion_train_1015",
+    "qevasion_train_2320",
+    "qevasion_train_354",
+    "qevasion_train_208",
+    "qevasion_train_842",
+    "qevasion_train_2524",
+    "qevasion_train_2369",
+    "qevasion_train_2467",
+    "qevasion_train_2462",
+    "qevasion_train_158",
+    "qevasion_train_323",
+    "qevasion_train_2618",
+    "qevasion_train_2006",
+    "qevasion_train_2623",
+    "qevasion_train_850",
+    "qevasion_train_471"
+  ],
+  "n_samples": 24,
+  "n_pairs_or_triplets": 960,
+  "micro_batch": 8,
+  "gradient_accumulation": 2,
+  "effective_batch": 16,
+  "max_length": 256,
+  "epoch": 1,
+  "learning_rate": 2e-05,
+  "margin": 0.25,
+  "iterations": 20,
+  "elapsed_seconds": 36.927222600003006,
+  "implementation_version": "amp-step-aware-v2",
+  "amp_initial_scale": 1024.0,
+  "optimizer_steps": 60,
+  "skipped_amp_updates": 0,
+  "scheduler_steps": 60,
+  "peak_cuda_allocated_gb": 2.1837596893310547,
+  "rss_gb": 1.4908599853515625,
+  "history": [
+    {
+      "microstep": 0,
+      "loss": 0.2711155116558075,
+      "elapsed_s": 0.29068080001161434
+    },
+    {
+      "microstep": 100,
+      "loss": 0.17497324127703906,
+      "elapsed_s": 30.637231500004418
+    },
+    {
+      "microstep": 119,
+      "loss": 0.08354502190884791,
+      "elapsed_s": 36.227258900005836
+    }
+  ],
+  "backbone": "sentence-transformers/paraphrase-mpnet-base-v2"
+}

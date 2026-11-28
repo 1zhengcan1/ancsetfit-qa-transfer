@@ -1,0 +1,212 @@
+[
+  {
+    "model": "tfidf_1",
+    "field": "source_group",
+    "group": "G1",
+    "n": 29,
+    "accuracy": 0.3103448275862069,
+    "macro_f1": 0.2723707664884136,
+    "labels_present": [
+      0,
+      1,
+      2
+    ],
+    "errors": 20,
+    "interview_urls": [
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5"
+    ]
+  },
+  {
+    "model": "tfidf_1",
+    "field": "source_group",
+    "group": "G2",
+    "n": 27,
+    "accuracy": 0.5185185185185185,
+    "macro_f1": 0.35555555555555557,
+    "labels_present": [
+      0,
+      1
+    ],
+    "errors": 13,
+    "interview_urls": [
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3"
+    ]
+  },
+  {
+    "model": "tfidf_1",
+    "field": "source_group",
+    "group": "G3",
+    "n": 26,
+    "accuracy": 0.7307692307692307,
+    "macro_f1": 0.36240310077519383,
+    "labels_present": [
+      0,
+      1
+    ],
+    "errors": 7,
+    "interview_urls": [
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4"
+    ]
+  },
+  {
+    "model": "tfidf_1",
+    "field": "source_group",
+    "group": "G4",
+    "n": 20,
+    "accuracy": 0.6,
+    "macro_f1": 0.42318840579710143,
+    "labels_present": [
+      0,
+      1,
+      2
+    ],
+    "errors": 8,
+    "interview_urls": [
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago"
+    ]
+  },
+  {
+    "model": "tfidf_1",
+    "field": "source_group",
+    "group": "G5",
+    "n": 20,
+    "accuracy": 0.6,
+    "macro_f1": 0.3593073593073593,
+    "labels_present": [
+      0,
+      1,
+      2
+    ],
+    "errors": 8,
+    "interview_urls": [
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas"
+    ]
+  },
+  {
+    "model": "tfidf_1",
+    "field": "source_group",
+    "group": "其他",
+    "n": 186,
+    "accuracy": 0.6236559139784946,
+    "macro_f1": 0.4634148036925814,
+    "labels_present": [
+      0,
+      1,
+      2
+    ],
+    "errors": 70,
+    "interview_urls": [
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-0",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1108",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1113",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1115",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1122",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1124",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1129",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1130",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1131",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1132",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1133",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1134",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1135",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1157",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-cannes",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-kapolei",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-lisbon-portugal",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-port-spain",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-toronto",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-washington-dc",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-chancellor-angela-merkel-germany-meseberg-germany",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-chancellor-angela-merkel-germany-stralsund",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-felipe-de-jesus-calderon-hinojosa-mexico",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan-camp-david-maryland",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hu-jintao-china",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-jakaya-mrisho-kikwete-tanzania-dar-es-salaam",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-john-agyekum-kufuor-ghana-accra",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-lee-myung-bak-south-korea",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-lee-myung-bak-south-korea-0",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-lee-myung-bak-south-korea-seoul",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-mahmoud-abbas-the-palestinian-authority-1",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-pervez-musharraf-pakistan",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-thomas-yayi-boni-benin-cotonou",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-toomas-ilves-estonia-tallinn",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-sochi",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-strelna-russia",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-anders-fogh-rasmussen-denmark-crawford",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-david-cameron-the-united-kingdom-london",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-ehud-olmert-israel-jerusalem",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-gordon-brown-the-united-kingdom-camp",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-john-w-howard-australia-sydney",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-julia-e-gillard-australia-canberra",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-junichiro-koizumi-japan",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-nuri-al-maliki-iraq",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-nuri-al-maliki-iraq-1",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada-and-president",
+      "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0"
+    ]
+  },
+  {
+    "model": "tfidf_1",
+    "field": "length_group",
+    "group": "0–128",
+    "n": 79,
+    "accuracy": 0.3924050632911392,
+    "macro_f1": 0.37886538014415255,
+    "labels_present": [
+      0,
+      1,
+      2
+    ],
+    "errors": 48,
+    "interview_urls": null
+  },
+  {
+    "model": "tfidf_1",
+    "field": "length_group",
+    "group": "129–256",
+    "n": 63,
+    "accuracy": 0.5555555555555556,
+    "macro_f1": 0.3941318455207344,
+    "labels_present": [
+      0,
+      1,
+      2
+    ],
+    "errors": 28,
+    "interview_urls": null
+  },
+  {
+    "model": "tfidf_1",
+    "field": "length_group",
+    "group": "257–512",
+    "n": 103,
+    "accuracy": 0.6407766990291263,
+    "macro_f1": 0.33811040339702764,
+    "labels_present": [
+      0,
+      1,
+      2
+    ],
+    "errors": 37,
+    "interview_urls": null
+  },
+  {
+    "model": "tfidf_1",
+    "field": "length_group",
+    "group": ">512",
+    "n": 63,
+    "accuracy": 0.7936507936507936,
+    "macro_f1": 0.4039460020768432,
+    "labels_present": [
+      0,
+      1,
+      2
+    ],
+    "errors": 13,
+    "interview_urls": null
+  }
+]

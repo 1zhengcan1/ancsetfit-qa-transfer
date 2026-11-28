@@ -1,0 +1,10 @@
+{
+  "forward_max_abs_difference": 0.0,
+  "gradient_max_abs_difference": {
+    "encoder.relative_attention_bias.weight": 0.0,
+    "encoder.layer.0.attention.attn.q.weight": 0.0,
+    "encoder.layer.11.output.dense.weight": 0.0
+  },
+  "dtype": "float32",
+  "dropout_seed": 123
+}

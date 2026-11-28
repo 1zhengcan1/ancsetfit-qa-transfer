@@ -1,0 +1,55 @@
+{
+  "task": "qnli",
+  "name": "eff_source_anc_p100_s42",
+  "n": 5463,
+  "accuracy": 0.7278052352187443,
+  "macro_precision": 0.729256150335796,
+  "macro_recall": 0.7282025253403988,
+  "macro_f1": 0.7275773611177017,
+  "confusion_matrix": [
+    [
+      2067,
+      635
+    ],
+    [
+      852,
+      1909
+    ]
+  ],
+  "classification_report": {
+    "entailment": {
+      "precision": 0.7081192189105858,
+      "recall": 0.7649888971132495,
+      "f1-score": 0.7354563244974204,
+      "support": 2702.0
+    },
+    "not_entailment": {
+      "precision": 0.7503930817610063,
+      "recall": 0.691416153567548,
+      "f1-score": 0.719698397737983,
+      "support": 2761.0
+    },
+    "accuracy": 0.7278052352187443,
+    "macro avg": {
+      "precision": 0.729256150335796,
+      "recall": 0.7282025253403988,
+      "f1-score": 0.7275773611177017,
+      "support": 5463.0
+    },
+    "weighted avg": {
+      "precision": 0.7294844276475456,
+      "recall": 0.7278052352187443,
+      "f1-score": 0.7274922688900972,
+      "support": 5463.0
+    }
+  },
+  "metadata": {
+    "seed": 42,
+    "ratio": 1.0,
+    "n_train": 94230,
+    "full_pool": 94230,
+    "frozen_encoder": "source_anc",
+    "elapsed_seconds": 9.86553909999202,
+    "scope": "target classifier annotation efficiency; encoder fixed and no target labels used for encoder"
+  }
+}

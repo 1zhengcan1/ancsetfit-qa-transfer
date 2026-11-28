@@ -1,0 +1,47 @@
+{
+  "scope": "One full representative pipeline rerun: raw inputs, cleaning and splitting, classical source and target baselines, fresh source AncSetFit k32 seed42 training, full source head, new target full head, test predictions. The entire 3-seed experiment matrix is not retrained.",
+  "checks": [
+    {
+      "task": "qevasion",
+      "name": "tfidf_1",
+      "n": 308,
+      "max_probability_abs_difference": 0.0,
+      "prediction_agreement": 1.0
+    },
+    {
+      "task": "qevasion",
+      "name": "tfidf_2",
+      "n": 308,
+      "max_probability_abs_difference": 0.0,
+      "prediction_agreement": 1.0
+    },
+    {
+      "task": "qnli",
+      "name": "tfidf_1",
+      "n": 5463,
+      "max_probability_abs_difference": 0.0,
+      "prediction_agreement": 1.0
+    },
+    {
+      "task": "qnli",
+      "name": "tfidf_2",
+      "n": 5463,
+      "max_probability_abs_difference": 0.0,
+      "prediction_agreement": 1.0
+    },
+    {
+      "task": "qevasion",
+      "name": "anc_k32_fullhead_s42",
+      "n": 308,
+      "max_probability_abs_difference": 0.0,
+      "prediction_agreement": 1.0
+    },
+    {
+      "task": "qnli",
+      "name": "eff_source_anc_p100_s42",
+      "n": 5463,
+      "max_probability_abs_difference": 0.0,
+      "prediction_agreement": 1.0
+    }
+  ]
+}

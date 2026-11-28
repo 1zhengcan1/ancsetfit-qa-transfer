@@ -1,0 +1,129 @@
+{
+  "task": "qevasion",
+  "name": "setfit_k8_s42",
+  "n": 308,
+  "accuracy": 0.5844155844155844,
+  "macro_precision": 0.4639324719273958,
+  "macro_recall": 0.5518832386682412,
+  "macro_f1": 0.47701498024078665,
+  "confusion_matrix": [
+    [
+      21,
+      49,
+      9
+    ],
+    [
+      33,
+      143,
+      30
+    ],
+    [
+      2,
+      5,
+      16
+    ]
+  ],
+  "classification_report": {
+    "Clear Reply": {
+      "precision": 0.375,
+      "recall": 0.26582278481012656,
+      "f1-score": 0.3111111111111111,
+      "support": 79.0
+    },
+    "Ambivalent Reply": {
+      "precision": 0.7258883248730964,
+      "recall": 0.6941747572815534,
+      "f1-score": 0.7096774193548387,
+      "support": 206.0
+    },
+    "Clear Non-Reply": {
+      "precision": 0.2909090909090909,
+      "recall": 0.6956521739130435,
+      "f1-score": 0.41025641025641024,
+      "support": 23.0
+    },
+    "accuracy": 0.5844155844155844,
+    "macro avg": {
+      "precision": 0.4639324719273958,
+      "recall": 0.5518832386682412,
+      "f1-score": 0.47701498024078665,
+      "support": 308.0
+    },
+    "weighted avg": {
+      "precision": 0.6034055325154771,
+      "recall": 0.5844155844155844,
+      "f1-score": 0.5850883883141947,
+      "support": 308.0
+    }
+  },
+  "metadata": {
+    "training": {
+      "task": "qevasion",
+      "method": "setfit",
+      "k_per_class": 8,
+      "seed": 42,
+      "sample_ids": [
+        "qevasion_train_190",
+        "qevasion_train_683",
+        "qevasion_train_983",
+        "qevasion_train_2202",
+        "qevasion_train_3295",
+        "qevasion_train_2113",
+        "qevasion_train_2934",
+        "qevasion_train_1082",
+        "qevasion_train_1136",
+        "qevasion_train_778",
+        "qevasion_train_764",
+        "qevasion_train_2354",
+        "qevasion_train_2265",
+        "qevasion_train_2007",
+        "qevasion_train_541",
+        "qevasion_train_2331",
+        "qevasion_train_2475",
+        "qevasion_train_1470",
+        "qevasion_train_990",
+        "qevasion_train_820",
+        "qevasion_train_2310",
+        "qevasion_train_2508",
+        "qevasion_train_170",
+        "qevasion_train_2705"
+      ],
+      "n_samples": 24,
+      "n_pairs_or_triplets": 960,
+      "micro_batch": 8,
+      "gradient_accumulation": 2,
+      "effective_batch": 16,
+      "max_length": 256,
+      "epoch": 1,
+      "learning_rate": 2e-05,
+      "margin": 0.25,
+      "iterations": 20,
+      "elapsed_seconds": 37.40162710001459,
+      "implementation_version": "amp-step-aware-v2",
+      "amp_initial_scale": 1024.0,
+      "optimizer_steps": 60,
+      "skipped_amp_updates": 0,
+      "scheduler_steps": 60,
+      "peak_cuda_allocated_gb": 2.1821727752685547,
+      "rss_gb": 2.1068115234375,
+      "history": [
+        {
+          "microstep": 0,
+          "loss": 0.2768661379814148,
+          "elapsed_s": 1.068469699996058
+        },
+        {
+          "microstep": 100,
+          "loss": 0.12464886283036321,
+          "elapsed_s": 30.892018100013956
+        },
+        {
+          "microstep": 119,
+          "loss": 0.012669258481381755,
+          "elapsed_s": 36.62797260002117
+        }
+      ],
+      "backbone": "sentence-transformers/paraphrase-mpnet-base-v2"
+    }
+  }
+}

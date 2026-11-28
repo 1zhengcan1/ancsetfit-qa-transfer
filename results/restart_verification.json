@@ -1,0 +1,21 @@
+{
+  "fresh_process_inference": [
+    {
+      "task": "qevasion",
+      "name": "anc_k32_fullhead_s42",
+      "n": 8,
+      "max_probability_abs_difference": 1.1102230246251565e-16,
+      "predictions_identical": true,
+      "fresh_process_pid": 58664
+    },
+    {
+      "task": "qnli",
+      "name": "eff_source_anc_p100_s42",
+      "n": 8,
+      "max_probability_abs_difference": 0.0004847537132558477,
+      "predictions_identical": true,
+      "fresh_process_pid": 8196
+    }
+  ],
+  "scope": "Fresh processes reload final source and target models; full metrics are recomputed from recorded predictions. This is not a second full retraining of all experiments."
+}

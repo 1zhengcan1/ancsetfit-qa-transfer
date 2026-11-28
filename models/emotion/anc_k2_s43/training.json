@@ -1,0 +1,50 @@
+{
+  "task": "emotion",
+  "method": "anc",
+  "k_per_class": 2,
+  "seed": 43,
+  "sample_ids": [
+    "emotion_train_2110",
+    "emotion_train_10029",
+    "emotion_train_15343",
+    "emotion_train_7194",
+    "emotion_train_9729",
+    "emotion_train_8161",
+    "emotion_train_4263",
+    "emotion_train_11605",
+    "emotion_train_4069",
+    "emotion_train_9308",
+    "emotion_train_1189",
+    "emotion_train_10648"
+  ],
+  "n_samples": 12,
+  "n_pairs_or_triplets": 480,
+  "micro_batch": 8,
+  "gradient_accumulation": 2,
+  "effective_batch": 16,
+  "max_length": 256,
+  "epoch": 1,
+  "learning_rate": 2e-05,
+  "margin": 0.25,
+  "iterations": 40,
+  "elapsed_seconds": 25.248556400008965,
+  "implementation_version": "amp-step-aware-v2",
+  "amp_initial_scale": 1024.0,
+  "optimizer_steps": 30,
+  "skipped_amp_updates": 0,
+  "peak_cuda_allocated_gb": 2.0586957931518555,
+  "rss_gb": 2.0657424926757812,
+  "history": [
+    {
+      "microstep": 0,
+      "loss": 0.27402549982070923,
+      "elapsed_s": 0.4077063000004273
+    },
+    {
+      "microstep": 59,
+      "loss": 0.04286370603209835,
+      "elapsed_s": 24.540936000004876
+    }
+  ],
+  "backbone": "sentence-transformers/paraphrase-mpnet-base-v2"
+}

@@ -1,0 +1,162 @@
+{
+  "task": "emotion",
+  "name": "setfit_k2_s42",
+  "n": 2000,
+  "accuracy": 0.2485,
+  "macro_precision": 0.28646298279339827,
+  "macro_recall": 0.2709675888744341,
+  "macro_f1": 0.2210214937889224,
+  "confusion_matrix": [
+    [
+      62,
+      60,
+      28,
+      157,
+      73,
+      201
+    ],
+    [
+      33,
+      242,
+      71,
+      31,
+      60,
+      258
+    ],
+    [
+      10,
+      42,
+      18,
+      14,
+      19,
+      56
+    ],
+    [
+      23,
+      28,
+      11,
+      105,
+      46,
+      62
+    ],
+    [
+      9,
+      9,
+      5,
+      11,
+      36,
+      154
+    ],
+    [
+      1,
+      6,
+      6,
+      5,
+      14,
+      34
+    ]
+  ],
+  "classification_report": {
+    "sadness": {
+      "precision": 0.4492753623188406,
+      "recall": 0.10671256454388985,
+      "f1-score": 0.17246175243393602,
+      "support": 581.0
+    },
+    "joy": {
+      "precision": 0.6253229974160207,
+      "recall": 0.34820143884892085,
+      "f1-score": 0.44731977818853974,
+      "support": 695.0
+    },
+    "love": {
+      "precision": 0.12949640287769784,
+      "recall": 0.11320754716981132,
+      "f1-score": 0.12080536912751678,
+      "support": 159.0
+    },
+    "anger": {
+      "precision": 0.32507739938080493,
+      "recall": 0.38181818181818183,
+      "f1-score": 0.3511705685618729,
+      "support": 275.0
+    },
+    "fear": {
+      "precision": 0.14516129032258066,
+      "recall": 0.16071428571428573,
+      "f1-score": 0.15254237288135594,
+      "support": 224.0
+    },
+    "surprise": {
+      "precision": 0.044444444444444446,
+      "recall": 0.5151515151515151,
+      "f1-score": 0.08182912154031288,
+      "support": 66.0
+    },
+    "accuracy": 0.2485,
+    "macro avg": {
+      "precision": 0.28646298279339827,
+      "recall": 0.2709675888744341,
+      "f1-score": 0.2210214937889224,
+      "support": 2000.0
+    },
+    "weighted avg": {
+      "precision": 0.42053207198212367,
+      "recall": 0.2485,
+      "f1-score": 0.28321884879901327,
+      "support": 2000.0
+    }
+  },
+  "metadata": {
+    "training": {
+      "task": "emotion",
+      "method": "setfit",
+      "k_per_class": 2,
+      "seed": 42,
+      "sample_ids": [
+        "emotion_train_9381",
+        "emotion_train_10799",
+        "emotion_train_14601",
+        "emotion_train_15674",
+        "emotion_train_4231",
+        "emotion_train_1621",
+        "emotion_train_4812",
+        "emotion_train_9914",
+        "emotion_train_11753",
+        "emotion_train_8728",
+        "emotion_train_9068",
+        "emotion_train_5674"
+      ],
+      "n_samples": 12,
+      "n_pairs_or_triplets": 480,
+      "micro_batch": 8,
+      "gradient_accumulation": 2,
+      "effective_batch": 16,
+      "max_length": 256,
+      "epoch": 1,
+      "learning_rate": 2e-05,
+      "margin": 0.25,
+      "iterations": 20,
+      "elapsed_seconds": 19.60442850002437,
+      "implementation_version": "amp-step-aware-v2",
+      "amp_initial_scale": 1024.0,
+      "optimizer_steps": 30,
+      "skipped_amp_updates": 0,
+      "peak_cuda_allocated_gb": 2.05940580368042,
+      "rss_gb": 2.0612335205078125,
+      "history": [
+        {
+          "microstep": 0,
+          "loss": 0.35971599817276,
+          "elapsed_s": 0.8197608000191394
+        },
+        {
+          "microstep": 59,
+          "loss": 0.07919424507072416,
+          "elapsed_s": 18.808821300015552
+        }
+      ],
+      "backbone": "sentence-transformers/paraphrase-mpnet-base-v2"
+    }
+  }
+}

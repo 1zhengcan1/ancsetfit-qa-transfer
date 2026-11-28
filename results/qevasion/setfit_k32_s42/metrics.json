@@ -1,0 +1,216 @@
+{
+  "task": "qevasion",
+  "name": "setfit_k32_s42",
+  "n": 308,
+  "accuracy": 0.4837662337662338,
+  "macro_precision": 0.4399086909110967,
+  "macro_recall": 0.5511458661722353,
+  "macro_f1": 0.4458577713697463,
+  "confusion_matrix": [
+    [
+      40,
+      32,
+      7
+    ],
+    [
+      73,
+      93,
+      40
+    ],
+    [
+      3,
+      4,
+      16
+    ]
+  ],
+  "classification_report": {
+    "Clear Reply": {
+      "precision": 0.3448275862068966,
+      "recall": 0.5063291139240507,
+      "f1-score": 0.41025641025641024,
+      "support": 79.0
+    },
+    "Ambivalent Reply": {
+      "precision": 0.7209302325581395,
+      "recall": 0.45145631067961167,
+      "f1-score": 0.5552238805970149,
+      "support": 206.0
+    },
+    "Clear Non-Reply": {
+      "precision": 0.25396825396825395,
+      "recall": 0.6956521739130435,
+      "f1-score": 0.37209302325581395,
+      "support": 23.0
+    },
+    "accuracy": 0.4837662337662338,
+    "macro avg": {
+      "precision": 0.4399086909110967,
+      "recall": 0.5511458661722353,
+      "f1-score": 0.4458577713697463,
+      "support": 308.0
+    },
+    "weighted avg": {
+      "precision": 0.5895918086317903,
+      "recall": 0.4837662337662338,
+      "f1-score": 0.504365309571835,
+      "support": 308.0
+    }
+  },
+  "metadata": {
+    "training": {
+      "task": "qevasion",
+      "method": "setfit",
+      "k_per_class": 32,
+      "seed": 42,
+      "sample_ids": [
+        "qevasion_train_234",
+        "qevasion_train_370",
+        "qevasion_train_223",
+        "qevasion_train_1665",
+        "qevasion_train_2113",
+        "qevasion_train_1667",
+        "qevasion_train_1136",
+        "qevasion_train_1545",
+        "qevasion_train_983",
+        "qevasion_train_1258",
+        "qevasion_train_683",
+        "qevasion_train_698",
+        "qevasion_train_1036",
+        "qevasion_train_541",
+        "qevasion_train_1591",
+        "qevasion_train_1770",
+        "qevasion_train_1889",
+        "qevasion_train_733",
+        "qevasion_train_2826",
+        "qevasion_train_188",
+        "qevasion_train_1010",
+        "qevasion_train_170",
+        "qevasion_train_1650",
+        "qevasion_train_1470",
+        "qevasion_train_2746",
+        "qevasion_train_1753",
+        "qevasion_train_2265",
+        "qevasion_train_3435",
+        "qevasion_train_1488",
+        "qevasion_train_739",
+        "qevasion_train_327",
+        "qevasion_train_2748",
+        "qevasion_train_2331",
+        "qevasion_train_778",
+        "qevasion_train_1256",
+        "qevasion_train_2297",
+        "qevasion_train_3295",
+        "qevasion_train_523",
+        "qevasion_train_1392",
+        "qevasion_train_2310",
+        "qevasion_train_820",
+        "qevasion_train_2218",
+        "qevasion_train_273",
+        "qevasion_train_215",
+        "qevasion_train_2441",
+        "qevasion_train_2812",
+        "qevasion_train_315",
+        "qevasion_train_2445",
+        "qevasion_train_2038",
+        "qevasion_train_2007",
+        "qevasion_train_2807",
+        "qevasion_train_2508",
+        "qevasion_train_1703",
+        "qevasion_train_571",
+        "qevasion_train_2705",
+        "qevasion_train_2004",
+        "qevasion_train_2354",
+        "qevasion_train_2618",
+        "qevasion_train_2437",
+        "qevasion_train_638",
+        "qevasion_train_1434",
+        "qevasion_train_1961",
+        "qevasion_train_1741",
+        "qevasion_train_2475",
+        "qevasion_train_1863",
+        "qevasion_train_2202",
+        "qevasion_train_512",
+        "qevasion_train_230",
+        "qevasion_train_2930",
+        "qevasion_train_1395",
+        "qevasion_train_1476",
+        "qevasion_train_2288",
+        "qevasion_train_308",
+        "qevasion_train_1405",
+        "qevasion_train_190",
+        "qevasion_train_857",
+        "qevasion_train_1698",
+        "qevasion_train_3447",
+        "qevasion_train_1211",
+        "qevasion_train_2934",
+        "qevasion_train_2776",
+        "qevasion_train_1082",
+        "qevasion_train_3367",
+        "qevasion_train_2346",
+        "qevasion_train_764",
+        "qevasion_train_1816",
+        "qevasion_train_1639",
+        "qevasion_train_2790",
+        "qevasion_train_994",
+        "qevasion_train_2799",
+        "qevasion_train_810",
+        "qevasion_train_257",
+        "qevasion_train_990",
+        "qevasion_train_1468",
+        "qevasion_train_833",
+        "qevasion_train_165"
+      ],
+      "n_samples": 96,
+      "n_pairs_or_triplets": 3840,
+      "micro_batch": 8,
+      "gradient_accumulation": 2,
+      "effective_batch": 16,
+      "max_length": 256,
+      "epoch": 1,
+      "learning_rate": 2e-05,
+      "margin": 0.25,
+      "iterations": 20,
+      "elapsed_seconds": 145.39075009999215,
+      "implementation_version": "amp-step-aware-v2",
+      "amp_initial_scale": 1024.0,
+      "optimizer_steps": 240,
+      "skipped_amp_updates": 0,
+      "scheduler_steps": 240,
+      "peak_cuda_allocated_gb": 2.190131664276123,
+      "rss_gb": 1.0715446472167969,
+      "history": [
+        {
+          "microstep": 0,
+          "loss": 0.28436389565467834,
+          "elapsed_s": 0.2926482000038959
+        },
+        {
+          "microstep": 100,
+          "loss": 0.24990088149905204,
+          "elapsed_s": 30.18538399998215
+        },
+        {
+          "microstep": 200,
+          "loss": 0.1728344376757741,
+          "elapsed_s": 59.877212899998995
+        },
+        {
+          "microstep": 300,
+          "loss": 0.027058787293499337,
+          "elapsed_s": 90.11463419999927
+        },
+        {
+          "microstep": 400,
+          "loss": 0.0025633395044133067,
+          "elapsed_s": 120.75734889999148
+        },
+        {
+          "microstep": 479,
+          "loss": 0.0013157834013028046,
+          "elapsed_s": 144.64931229999638
+        }
+      ],
+      "backbone": "sentence-transformers/paraphrase-mpnet-base-v2"
+    }
+  }
+}

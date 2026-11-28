@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+*.pptx binary
+# Preserve the exact bytes covered by the upstream asset SHA256 manifest.
+models/base/** -text

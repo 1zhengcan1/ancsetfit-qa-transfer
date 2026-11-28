@@ -1,0 +1,103 @@
+{
+  "task": "qnli",
+  "name": "setfit_k8_s42",
+  "n": 5463,
+  "accuracy": 0.5299286106534871,
+  "macro_precision": 0.5329931867761766,
+  "macro_recall": 0.5277859023498228,
+  "macro_f1": 0.5094957040879204,
+  "confusion_matrix": [
+    [
+      890,
+      1812
+    ],
+    [
+      756,
+      2005
+    ]
+  ],
+  "classification_report": {
+    "entailment": {
+      "precision": 0.5407047387606319,
+      "recall": 0.32938564026646927,
+      "f1-score": 0.4093836246550138,
+      "support": 2702.0
+    },
+    "not_entailment": {
+      "precision": 0.5252816347917213,
+      "recall": 0.7261861644331764,
+      "f1-score": 0.609607783520827,
+      "support": 2761.0
+    },
+    "accuracy": 0.5299286106534871,
+    "macro avg": {
+      "precision": 0.5329931867761766,
+      "recall": 0.5277859023498228,
+      "f1-score": 0.5094957040879204,
+      "support": 5463.0
+    },
+    "weighted avg": {
+      "precision": 0.5329099025793831,
+      "recall": 0.5299286106534871,
+      "f1-score": 0.5105769072156051,
+      "support": 5463.0
+    }
+  },
+  "metadata": {
+    "training": {
+      "task": "qnli",
+      "method": "setfit",
+      "k_per_class": 8,
+      "seed": 42,
+      "sample_ids": [
+        "qnli_train_32725",
+        "qnli_train_8221",
+        "qnli_train_24180",
+        "qnli_train_27822",
+        "qnli_train_6809",
+        "qnli_train_4314",
+        "qnli_train_97006",
+        "qnli_train_96390",
+        "qnli_train_88243",
+        "qnli_train_63091",
+        "qnli_train_22120",
+        "qnli_train_46497",
+        "qnli_train_11393",
+        "qnli_train_52880",
+        "qnli_train_45987",
+        "qnli_train_304"
+      ],
+      "n_samples": 16,
+      "n_pairs_or_triplets": 640,
+      "micro_batch": 8,
+      "gradient_accumulation": 2,
+      "effective_batch": 16,
+      "max_length": 256,
+      "epoch": 1,
+      "learning_rate": 2e-05,
+      "margin": 0.25,
+      "iterations": 20,
+      "elapsed_seconds": 30.783866100013256,
+      "implementation_version": "amp-step-aware-v2",
+      "amp_initial_scale": 1024.0,
+      "optimizer_steps": 40,
+      "skipped_amp_updates": 0,
+      "scheduler_steps": 40,
+      "peak_cuda_allocated_gb": 2.0631537437438965,
+      "rss_gb": 2.2687110900878906,
+      "history": [
+        {
+          "microstep": 0,
+          "loss": 0.1128382459282875,
+          "elapsed_s": 1.557840599998599
+        },
+        {
+          "microstep": 79,
+          "loss": 0.23001210608437092,
+          "elapsed_s": 29.449110999994446
+        }
+      ],
+      "backbone": "sentence-transformers/paraphrase-mpnet-base-v2"
+    }
+  }
+}

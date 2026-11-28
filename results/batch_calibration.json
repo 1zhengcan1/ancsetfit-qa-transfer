@@ -1,0 +1,18 @@
+[
+  {
+    "batch": 2,
+    "sequence_length": 256,
+    "steps": 2,
+    "elapsed_seconds": 1.7576624999928754,
+    "peak_allocated_gb": 2.0626039505004883,
+    "peak_reserved_gb": 2.244140625
+  },
+  {
+    "batch": 8,
+    "sequence_length": 256,
+    "steps": 2,
+    "elapsed_seconds": 0.8225518999970518,
+    "peak_allocated_gb": 2.088923454284668,
+    "peak_reserved_gb": 2.24609375
+  }
+]

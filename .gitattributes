@@ -4,3 +4,6 @@
 *.pptx binary
 # Preserve the exact bytes covered by the upstream asset SHA256 manifest.
 models/base/** -text
+
+# Preserve the experiment protocol bytes referenced by selection.json.
+supplement/head_tuning/protocol.json -text

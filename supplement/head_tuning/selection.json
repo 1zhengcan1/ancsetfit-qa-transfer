@@ -1,0 +1,32 @@
+{
+  "protocol_sha256": "180922587cfff61b7cc3ecd055e0c78af2d66e3d0ed3f9b58aeb808bfaaab7a4",
+  "criterion": "validation macro-F1 only",
+  "selected": {
+    "frozen_mpnet": {
+      "model": "frozen_mpnet",
+      "C": 0.1,
+      "class_weight": null,
+      "accuracy": 0.5527426160337553,
+      "macro_precision": 0.430776387175118,
+      "macro_recall": 0.43488497337723037,
+      "macro_f1": 0.4320793260269888,
+      "seconds": 0.6109257000061916,
+      "solver_iterations": [
+        124
+      ]
+    },
+    "anc_k32_s42": {
+      "model": "anc_k32_s42",
+      "C": 0.1,
+      "class_weight": null,
+      "accuracy": 0.5506329113924051,
+      "macro_precision": 0.4312002491525475,
+      "macro_recall": 0.43629130593830023,
+      "macro_f1": 0.43267929854330545,
+      "seconds": 0.42424779999419115,
+      "solver_iterations": [
+        133
+      ]
+    }
+  }
+}

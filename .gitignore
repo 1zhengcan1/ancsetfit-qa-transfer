@@ -17,3 +17,9 @@ tools/
 history/
 qa/
 reports/
+
+# Supplementary local artifacts
+supplement/**/models/
+supplement/**/report/
+supplement/**/run_status.json
+supplement/head_tuning_rerun*/

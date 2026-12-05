@@ -1,0 +1,25 @@
+{
+  "scope": "QEvasion classification-head tuning only",
+  "models": [
+    "frozen_mpnet",
+    "anc_k32_s42"
+  ],
+  "C": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "class_weight": [
+    null,
+    "balanced"
+  ],
+  "selection": "highest validation macro-F1; first listed candidate wins ties",
+  "encoder": "fixed; reconstruct original seed42 checkpoint only because original local assets are unavailable",
+  "splits": "original fixed source split: train2327/valid474/test308",
+  "test_policy": "select on validation and persist selection before loading test embeddings or labels for supplementary evaluation",
+  "comparison": "retain original fixed-parameter results; no search expansion based on test results",
+  "limitations": [
+    "256-token neural truncation versus full-text TF-IDF remains unchanged",
+    "one fixed encoder seed; no claim of significance"
+  ]
+}

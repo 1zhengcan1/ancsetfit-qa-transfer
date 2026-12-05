@@ -1,0 +1,72 @@
+{
+  "model": "frozen_mpnet",
+  "variant": "selected",
+  "n_test": 308,
+  "accuracy": 0.5616883116883117,
+  "macro_precision": 0.4212542522401678,
+  "macro_recall": 0.4144113576737501,
+  "macro_f1": 0.4174776923618704,
+  "confusion_matrix": [
+    [
+      22,
+      57,
+      0
+    ],
+    [
+      46,
+      145,
+      15
+    ],
+    [
+      6,
+      11,
+      6
+    ]
+  ],
+  "classification_report": {
+    "Clear Reply": {
+      "precision": 0.2972972972972973,
+      "recall": 0.27848101265822783,
+      "f1-score": 0.2875816993464052,
+      "support": 79.0
+    },
+    "Ambivalent Reply": {
+      "precision": 0.6807511737089202,
+      "recall": 0.7038834951456311,
+      "f1-score": 0.6921241050119332,
+      "support": 206.0
+    },
+    "Clear Non-Reply": {
+      "precision": 0.2857142857142857,
+      "recall": 0.2608695652173913,
+      "f1-score": 0.2727272727272727,
+      "support": 23.0
+    },
+    "accuracy": 0.5616883116883117,
+    "macro avg": {
+      "precision": 0.4212542522401678,
+      "recall": 0.4144113576737501,
+      "f1-score": 0.4174776923618704,
+      "support": 308.0
+    },
+    "weighted avg": {
+      "precision": 0.5528982364998463,
+      "recall": 0.5616883116883117,
+      "f1-score": 0.5570430102388036,
+      "support": 308.0
+    }
+  },
+  "parameters": {
+    "model": "frozen_mpnet",
+    "C": 0.1,
+    "class_weight": null,
+    "accuracy": 0.5527426160337553,
+    "macro_precision": 0.430776387175118,
+    "macro_recall": 0.43488497337723037,
+    "macro_f1": 0.4320793260269888,
+    "seconds": 0.6109257000061916,
+    "solver_iterations": [
+      124
+    ]
+  }
+}

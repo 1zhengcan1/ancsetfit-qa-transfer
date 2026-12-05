@@ -1,0 +1,21 @@
+{
+  "validation_candidates_verified": 12,
+  "test_settings_verified": 4,
+  "selection_matches_validation_argmax": true,
+  "validation_test_ids_disjoint": true,
+  "probabilities_and_metrics_verified": true,
+  "original_recovery": [
+    {
+      "model": "frozen_mpnet",
+      "original_result": "frozen_base_full",
+      "max_probability_difference": 1.1102230246251565e-16,
+      "prediction_agreement": 1.0
+    },
+    {
+      "model": "anc_k32_s42",
+      "original_result": "anc_k32_fullhead_s42",
+      "max_probability_difference": 1.1102230246251565e-16,
+      "prediction_agreement": 1.0
+    }
+  ]
+}

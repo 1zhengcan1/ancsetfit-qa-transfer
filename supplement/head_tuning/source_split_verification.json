@@ -1,0 +1,9 @@
+{
+  "samples": {
+    "train": 2327,
+    "valid": 474,
+    "test": 308
+  },
+  "sample_ids_and_labels_match_original": true,
+  "sources_and_text_pairs_disjoint": true
+}
